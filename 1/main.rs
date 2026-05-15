@@ -6,3 +6,6 @@ fn main(){
 //              ./main
 // cargo - package manager
 // cargo new hello - makes new project 
+// cargo build - to build the project 
+// cargo run - to run 
+// cargo --help
